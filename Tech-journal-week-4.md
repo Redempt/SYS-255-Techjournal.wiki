@@ -1,1 +1,3 @@
 This week we installed and configured DHCP on a Linux server. Once again this didn't feel too unfamiliar to me, though I'm realizing just how bad DHCP's security is by default. I explored how default DHCP works. We learned about DORA, or how leases are given. We also saw how leases are released, and I saw a packet capture of that. The client tells the server it is releasing the DHCP lease, and it seems there is no reply from the server. Lastly, there is renewal, wherein the client sends a DHCP request packet to renew the lease, and the DHCP server replies with an ACK.
+
+To secure SSH, I uncommented the line `# PermitRootLogin yes` in /etc/ssh/sshd_config and changed yes to no.
