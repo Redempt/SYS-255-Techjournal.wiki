@@ -1,0 +1,3 @@
+This week, we worked with Active Directory, primarily. It has been frustrating - there are so many UIs to navigate, and all of them are convoluted.
+
+Next week is the assessment. We will need to recreate our environments including the firewall, workstation, AD domain, and DHCP server. I feel confident in my ability to do this, and setting up the firewall at least should take only a couple of minutes. I will be able to look back on previous labs we have done since it's open-note, so if I get lost I should be able to refer to them for help. I think I will be able to get it done within the class period, but if I don't, then I'll be able to RDP in from home and finish it up on my own time.
